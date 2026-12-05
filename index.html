@@ -18,7 +18,7 @@
   --emr:#546e7a;--emt:#1565c0;--aemt:#6a1b9a;--sga:#00695c;--iv:#e65100;--con:#37474f;
   --als:#e65100;
   --bg:#f0f4f8;--card:#fff;--txt:#1a1a2e;--txt2:#546e7a;--bdr:#dde3ec;
-  --hdr:#0d47a1;--hdr-txt:#fff;
+  --hdr:#0d47a1;--hdr-txt:#fff;--ref:#64748b;
   --radius:12px;--shadow:0 2px 8px rgba(0,0,0,.1);
 }
 @media(prefers-color-scheme:dark){
@@ -126,6 +126,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 .c-admin .card-hdr{border-left:4px solid var(--adm)}
 .c-admin .sec-dot{background:var(--adm)}
 .c-admin .sec-badge{background:var(--adm)}
+.c-reference .card-hdr{border-left:4px solid var(--ref)}
+.c-reference .sec-dot{background:var(--ref)}
+.c-reference .sec-badge{background:var(--ref)}
 
 .card-tags{display:flex;flex-wrap:wrap;gap:4px;padding:0 14px 10px}
 .tag{font-size:11px;padding:2px 7px;border-radius:10px;
@@ -268,6 +271,7 @@ h5.subsect{font-size:12px;font-weight:800;text-transform:uppercase;
     <button class="tab" data-s="procedures">Procedures</button>
     <button class="tab" data-s="medications">Medications</button>
     <button class="tab" data-s="admin">Admin</button>
+    <button class="tab" data-s="reference">Reference</button>
   </div>
 </div>
 
@@ -777,7 +781,8 @@ body:`<div class="als-note">⚡ Bold = Consider Paramedic (ALS) eval and/or tran
 <li>Use weight-based system (length-based tape)</li>
 <li>Use pediatric defib pads when available; adult pads if pediatric unavailable</li>
 <li>Not responding → consider Withholding/Terminating Resuscitation</li>
-<li>Spontaneous resuscitation → Cardiac Arrest – Pediatric ROSC protocol</li></ul></div></div>`},
+<li>Spontaneous resuscitation → Cardiac Arrest – Pediatric ROSC protocol</li></ul></div></div>
+<p style="font-size:12px;padding-top:6px;color:var(--txt2)"><a class="mlink" onclick="openProto('pediatric-vital-signs');return false;" href="#">📋 Pediatric facts and vital signs (reference)</a></p></div>`},
 
 {id:'cardiac-arrest-pediatric-rosc',title:'Cardiac Arrest – Pediatric ROSC',section:'medical',
 tags:'pediatric ROSC return spontaneous circulation post arrest child infant resuscitation',
@@ -811,7 +816,8 @@ body:`<div class="als-note">⚡ Bold = Consider Paramedic (ALS) eval and/or tran
 <div class="lv consider-lv"><div class="lv-tag consider-tag">General Considerations</div><ul>
 <li>Transport all ROSC patients to closest hospital with interventional capability per local criteria</li>
 <li>Observe for sustained stability — 5–10 min adequate for packaging/loading</li>
-<li>Avoid hypothermia</li></ul></div></div>`},
+<li>Avoid hypothermia</li></ul></div></div>
+<p style="font-size:12px;padding-top:6px;color:var(--txt2)"><a class="mlink" onclick="openProto('pediatric-vital-signs');return false;" href="#">📋 Pediatric facts and vital signs (reference)</a></p></div>`},
 
 {id:'drowning',title:'Drowning / Submersion',section:'medical',
 tags:'drowning submersion near drowning water CPAP hypothermia barotrauma decompression',
@@ -1191,7 +1197,8 @@ body:`<div class="als-note">⚡ Bold = Consider Paramedic (ALS) eval and/or tran
 <li>Many infants appear normal by the time EMS arrives</li>
 <li>Consider non-accidental trauma</li>
 <li>Serious causes: pneumonia, bronchiolitis, seizure, sepsis, intracranial hemorrhage, meningitis</li>
-<li>More frequent in premature infants and those with cystic fibrosis, bronchiolitis, or congenital heart disease</li></ul></div></div>`},
+<li>More frequent in premature infants and those with cystic fibrosis, bronchiolitis, or congenital heart disease</li></ul></div></div>
+<p style="font-size:12px;padding-top:6px;color:var(--txt2)"><a class="mlink" onclick="openProto('pediatric-vital-signs');return false;" href="#">📋 Pediatric facts and vital signs (reference)</a></p></div>`},
 
 {id:'respiratory-distress',title:'Respiratory Distress / Reactive Airway Disease',section:'medical',
 tags:'respiratory distress asthma COPD albuterol bronchospasm wheezing shortness breath dyspnea CPAP stridor airway',
@@ -2429,6 +2436,40 @@ body:`<div class="mgmt">
 <li><strong>Hyperglycemia:</strong> Blood glucose &gt;250 mg/dL (symptomatic)</li>
 <li><strong>Sepsis HR:</strong> &gt;90 bpm AND RR &gt;22 (plus infection and EtCO₂ &lt;26)</li></ul></div></div>`},
 
+{id:'pediatric-vital-signs',title:'Pediatric facts and vital signs',section:'reference',
+tags:'pediatric facts vital signs normal range heart rate respiratory rate systolic blood pressure weight kilos pounds age rule of 60 fontanelle sick kid indicators',
+body:`<div class="proto-note">📋 Pediatric facts and vital signs — normal ranges and quick pediatric assessment facts.</div>
+<table class="dose-table" style="font-size:13px"><thead><tr><th>Age Group</th><th>Respiratory Rate</th><th>Heart Rate</th><th>Systolic BP</th><th>Weight (kg)</th><th>Weight (lb)</th></tr></thead><tbody>
+<tr><td>Newborn</td><td>30–50 /min</td><td>120–160 bpm</td><td>50–70 mmHg</td><td>2–3</td><td>4.5–7</td></tr>
+<tr><td>Infant (1–12 months)</td><td>20–30 /min</td><td>80–140 bpm</td><td>70–100 mmHg</td><td>4–10</td><td>9–22</td></tr>
+<tr><td>Toddler (1–3 yrs.)</td><td>20–30 /min</td><td>80–130 bpm</td><td>80–110 mmHg</td><td>10–14</td><td>22–31</td></tr>
+<tr><td>Preschooler (3–5 yrs.)</td><td>20–30 /min</td><td>80–120 bpm</td><td>80–110 mmHg</td><td>14–18</td><td>31–40</td></tr>
+<tr><td>School Age (6–12 yrs.)</td><td>20–30 /min</td><td>70–110 bpm</td><td>80–120 mmHg</td><td>20–42</td><td>41–92</td></tr>
+<tr><td>Adolescent (13+ yrs.)</td><td>12–20 /min</td><td>55–105 bpm</td><td>110–120 mmHg</td><td>&gt;50</td><td>&gt;110</td></tr>
+</tbody></table>
+<h5 class="subsect">Rule of 60 — pediatric vital-sign check</h5>
+<p>A child is okay if all three hold; outside any of these, think abnormal:</p>
+<ul>
+<li>Heart rate &gt;60 bpm — if below, worry</li>
+<li>Respiratory rate 20–60 /min is fine</li>
+<li>Systolic BP &gt; min systolic (70 + 2 × age years), about 70 + age×2 mmHg</li>
+</ul>
+<h5 class="subsect">Fontanelle — baby skull soft spots</h5>
+<ul>
+<li><strong>Frontal (anterior) fontanelle:</strong> usually closes around 12–18 months; check for bulging (pressure) or sunken (dehydration).</li>
+<li><strong>Posterior fontanelle:</strong> usually closes around 2–3 months.</li>
+</ul>
+<h5 class="subsect">Indicators of a sick kid — red flags</h5>
+<ul>
+<li>Lethargy or decreased alertness / change in level of consciousness</li>
+<li>Poor feeding or refusal to drink/feed</li>
+<li>Fever >38 °C (or any fever in a newborn under 3 months)</li>
+<li>Breathing difficulty / increased work of breathing</li>
+<li>Altered skin color — pallor, mottling, cyanosis</li>
+<li>Persistent irritability or high-pitched cry</li>
+</ul>
+<p style="font-size:12px;padding:4px 0;color:var(--txt2)">Values transcribed from the Pediatric Vital Sign Normal Ranges reference table; Rule of 60, Fontanelle, and sick-kid indicators from General Pediatrics for the EMS Provider (quick facts).</p>`},
+
 {id:'mnemonics',title:'Mnemonics — Quick Reference',section:'admin',
 tags:'SAMPLE OPQRST FAST BEFAST LAMS MARCHH AEIOU TIPS Hs Ts mnemonics memory assessment',
 body:`<div class="mgmt">
@@ -2583,7 +2624,7 @@ function render(){
       <div class="card-hdr">
         <span class="sec-dot"></span>
         <span class="card-title">${hl(p.title)}</span>
-        <span class="sec-badge">${p.section==='admin'?'ADMIN':p.section==='medical'?'MED':p.section==='trauma'?'TRAUMA':p.section==='procedures'?'PROC':'MED'}</span>
+        <span class="sec-badge">${p.section==='admin'?'ADMIN':p.section==='medical'?'MED':p.section==='trauma'?'TRAUMA':p.section==='procedures'?'PROC':p.section==='medications'?'MEDS':p.section==='reference'?'REF':'ADMIN'}</span>
       </div>
       <div class="card-tags">${p.tags.split(' ').slice(0,6).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
     </div>`).join('');
@@ -2601,7 +2642,8 @@ function openProto(id){
     p.section==='medical'?'#1565c0':
     p.section==='trauma'?'#c62828':
     p.section==='procedures'?'#6a1b9a':
-    p.section==='medications'?'#2e7d32':'#455a64';
+    p.section==='medications'?'#2e7d32':
+    p.section==='reference'?'#64748b':'#455a64';
   document.getElementById('modal-body').innerHTML=p.body;
   modal.hidden=false;
   modal.scrollTop=0;
