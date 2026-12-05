@@ -1,6 +1,10 @@
 # WA Protocols
 
+Unofficial, non-sanctioned reference app for the Washington State 2024 BLS/ILS Protocol Guidance (EMR, EMT, AEMT). For reference only — not a substitute for training, medical direction, or clinical judgment.
+
 Offline-first PWA of the Washington State 2024 BLS/ILS Protocol Guidance (EMR, EMT, AEMT).
+
+Source document: https://doh.wa.gov/sites/default/files/2024-08/530-281-BLS-ILSProtocolGuidance.pdf (Washington State DOH 2024 BLS/ILS Protocol Guidance).
 
 Live site: https://johnspeare.github.io/wa-ems-protocols/
 
@@ -21,3 +25,11 @@ Open **https://johnspeare.github.io/wa-ems-protocols/** in your browser, then fo
 ## About
 
 Single-file PWA (`index.html` with embedded CSS/JS, no build step) plus `manifest.json`, `sw.js`, and one icon. Source protocol data is hand-converted from the WA DOH protocol PDF into a `PROTOCOLS` array of `{id, title, section, tags, body}` records with client-side search/filter and modal detail view via hash-based deep linking.
+
+## Change log
+
+Genesis: 2026-06-19 — Initial commit: offline-first PWA of the WA BLS/ILS 2024 protocols (index.html, manifest.json, sw.js, icon).
+
+- 2026-12-05 — Pediatric: renamed reference card to "Pediatric facts and vital signs," added Rule of 60, Fontanelle, and sick-kid indicators plus a Reference tab, and linked pediatric protocols to the vitals reference (index.html)
+
+> Note: keep this public change log updated for each major addition or change to `index.html`.
