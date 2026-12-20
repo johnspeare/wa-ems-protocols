@@ -32,4 +32,6 @@ Genesis: 2026-06-19 — Initial commit: offline-first PWA of the WA BLS/ILS 2024
 
 - 2026-12-05 — Pediatric: renamed reference card to "Pediatric facts and vital signs," added Rule of 60, Fontanelle, and sick-kid indicators plus a Reference tab, and linked pediatric protocols to the vitals reference (index.html)
 
+- 2026-12-20 — Reference: added Glasgow Coma Scale (GCS) reference card (Eye/Verbal/Motor scoring table, documentation, severity classes) and linked every body-text "GCS" mention in Universal Patient Care, Sepsis, General Trauma, Crush Injury, Facial/Head Trauma, and TBI to the new card (index.html)
+
 > Note: keep this public change log updated for each major addition or change to `index.html`.
